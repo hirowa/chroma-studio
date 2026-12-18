@@ -2,6 +2,8 @@
 
 Hardware-accelerated, color grading, 3D LUT lab, and batch photo editor built with **WebGL2**, **React + TypeScript**, and **Rust (Tauri v2)**.
 
+![Chroma Studio Preview](docs/preview.jpg)
+
 ## Features
 - **GPU Color Engine:** Real-time WebGL2 pipeline with Input/Output Color Space Transforms (sRGB, Rec.709, Display P3, Rec.2020, ACEScct, ACEScg, DaVinci Wide Gamut, Sony S-Log2/3, ARRI LogC3/4, RED Log3G10, Canon Log 2/3, Fujifilm F-Log/2, Panasonic V-Log, Blackmagic Film Gen5, Nikon N-Log, DJI D-Log, Apple Log, OM-LOG400).
 - **Tactile Grading Controls:** 2-axis Balance XY pads, Shadow/Highlight RGB sliders, Scattering dual color wheels, Refraction 6-node hexagon wheels, 5 horizontal spline curves, and Spotlight / Halation / Diffusion / Texture FX.

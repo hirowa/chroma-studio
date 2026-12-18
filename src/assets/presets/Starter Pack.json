@@ -1,0 +1,40 @@
+[
+  {
+    "id": "starter-kodak-warm",
+    "name": "Warm Film 400",
+    "category": "Starter Pack",
+    "description": "Balanced warm highlights with gentle shadow lift.",
+    "grade": {
+      "exposure": 0.08,
+      "contrast": 0.16,
+      "blacks": 0.1,
+      "temperature": 0.14,
+      "vibrance": 0.12,
+      "splitTone": {
+        "shadowHue": 205,
+        "shadowAmount": 0.2,
+        "highlightHue": 42,
+        "highlightAmount": 0.25,
+        "balance": 0.05
+      }
+    }
+  },
+  {
+    "id": "starter-cool-cine",
+    "name": "Night Cinema",
+    "category": "Starter Pack",
+    "description": "Cool shadows with subtle amber speculars.",
+    "grade": {
+      "contrast": 0.24,
+      "highlights": -0.15,
+      "temperature": -0.12,
+      "splitTone": {
+        "shadowHue": 208,
+        "shadowAmount": 0.36,
+        "highlightHue": 38,
+        "highlightAmount": 0.24,
+        "balance": -0.1
+      }
+    }
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "edit-scandi-airy",
+    "name": "Scandinavian Airy",
+    "category": "Editorial & Commercial",
+    "description": "Bright, clean whites with muted cool-gray shadows.",
+    "grade": {
+      "exposure": 0.28,
+      "contrast": -0.05,
+      "highlights": -0.2,
+      "shadows": 0.22,
+      "temperature": -0.08,
+      "saturation": -0.14,
+      "vibrance": 0.1
+    }
+  },
+  {
+    "id": "edit-skin-portrait",
+    "name": "Skin-Safe Portrait",
+    "category": "Editorial & Commercial",
+    "description": "Flattering warm midtones with protected highlight roll-off.",
+    "grade": {
+      "exposure": 0.12,
+      "contrast": 0.1,
+      "highlights": -0.24,
+      "shadows": 0.16,
+      "temperature": 0.1,
+      "tint": 0.04,
+      "vibrance": 0.14,
+      "filmFx": {
+        "printStrength": 0.2,
+        "printWarmth": 0.1,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0,
+        "grainSize": 1,
+        "diffusionAmount": 0.12,
+        "relightAmount": 0.15,
+        "sharpness": 0.14
+      }
+    }
+  },
+  {
+    "id": "edit-buttercream",
+    "name": "High-Key Buttercream",
+    "category": "Editorial & Commercial",
+    "description": "Soft creamy highlights with gentle low-contrast warmth.",
+    "grade": {
+      "exposure": 0.35,
+      "contrast": -0.1,
+      "blacks": 0.14,
+      "temperature": 0.16,
+      "saturation": -0.08,
+      "splitTone": {
+        "shadowHue": 38,
+        "shadowAmount": 0.1,
+        "highlightHue": 46,
+        "highlightAmount": 0.2,
+        "balance": 0.2
+      }
+    }
+  },
+  {
+    "id": "edit-crisp-arch",
+    "name": "Crisp Architecture",
+    "category": "Editorial & Commercial",
+    "description": "Neutral white balance with sharp micro-contrast and clean blacks.",
+    "grade": {
+      "contrast": 0.22,
+      "highlights": -0.18,
+      "shadows": 0.14,
+      "whites": 0.12,
+      "vibrance": 0.08,
+      "filmFx": {
+        "printStrength": 0,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0,
+        "grainSize": 1,
+        "diffusionAmount": 0,
+        "relightAmount": 0,
+        "sharpness": 0.38
+      }
+    }
+  },
+  {
+    "id": "edit-fashion-matte",
+    "name": "Fashion Matte",
+    "category": "Editorial & Commercial",
+    "description": "Runway editorial matte blacks with controlled skin saturation.",
+    "grade": {
+      "contrast": 0.16,
+      "blacks": 0.18,
+      "saturation": -0.16,
+      "vibrance": 0.18,
+      "splitTone": {
+        "shadowHue": 225,
+        "shadowAmount": 0.16,
+        "highlightHue": 36,
+        "highlightAmount": 0.14,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "edit-studio-neutral",
+    "name": "Studio Neutral",
+    "category": "Editorial & Commercial",
+    "description": "True-color commercial baseline with subtle dynamic range recovery.",
+    "grade": {
+      "contrast": 0.1,
+      "highlights": -0.2,
+      "shadows": 0.15,
+      "vibrance": 0.08,
+      "filmFx": {
+        "printStrength": 0,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0,
+        "grainSize": 1,
+        "diffusionAmount": 0,
+        "relightAmount": 0.05,
+        "sharpness": 0.22
+      }
+    }
+  },
+  {
+    "id": "edit-sunlit-linen",
+    "name": "Sunlit Linen",
+    "category": "Editorial & Commercial",
+    "description": "Warm organic daylight feel with soft pastel shadows.",
+    "grade": {
+      "exposure": 0.18,
+      "contrast": 0.04,
+      "temperature": 0.14,
+      "blacks": 0.1,
+      "vibrance": 0.1,
+      "saturation": -0.06
+    }
+  }
+]

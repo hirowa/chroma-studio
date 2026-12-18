@@ -1,0 +1,130 @@
+[
+  {
+    "id": "travel-nordic-slate",
+    "name": "Nordic Slate & Moss",
+    "category": "Travel & Landscape",
+    "description": "Cool overcast slate tones with rich desaturated forest greens.",
+    "grade": {
+      "contrast": 0.16,
+      "highlights": -0.22,
+      "temperature": -0.14,
+      "saturation": -0.18,
+      "vibrance": 0.15,
+      "splitTone": {
+        "shadowHue": 212,
+        "shadowAmount": 0.2,
+        "highlightHue": 190,
+        "highlightAmount": 0.1,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "travel-med-cobalt",
+    "name": "Mediterranean Cobalt",
+    "category": "Travel & Landscape",
+    "description": "Crisp sunlight with vivid cobalt blues and clean whitewashed walls.",
+    "grade": {
+      "exposure": 0.1,
+      "contrast": 0.18,
+      "highlights": -0.16,
+      "temperature": -0.05,
+      "vibrance": 0.28,
+      "saturation": 0.1
+    }
+  },
+  {
+    "id": "travel-golden-mesa",
+    "name": "Golden Desert Mesa",
+    "category": "Travel & Landscape",
+    "description": "Warm terracotta sandstone glow with deep twilight sky contrast.",
+    "grade": {
+      "contrast": 0.22,
+      "temperature": 0.24,
+      "vibrance": 0.2,
+      "splitTone": {
+        "shadowHue": 215,
+        "shadowAmount": 0.2,
+        "highlightHue": 38,
+        "highlightAmount": 0.3,
+        "balance": 0.1
+      }
+    }
+  },
+  {
+    "id": "travel-alpine-crisp",
+    "name": "Alpine Crisp",
+    "category": "Travel & Landscape",
+    "description": "Clear mountain air contrast with sharp rock detail and pure snow whites.",
+    "grade": {
+      "contrast": 0.2,
+      "highlights": -0.22,
+      "shadows": 0.18,
+      "whites": 0.14,
+      "temperature": -0.08,
+      "vibrance": 0.18,
+      "filmFx": {
+        "printStrength": 0.15,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0,
+        "grainSize": 1,
+        "diffusionAmount": 0,
+        "relightAmount": 0.08,
+        "sharpness": 0.35
+      }
+    }
+  },
+  {
+    "id": "travel-tropical-jade",
+    "name": "Tropical Jade",
+    "category": "Travel & Landscape",
+    "description": "Deep emerald jungle foliage with bright turquoise water pops.",
+    "grade": {
+      "contrast": 0.16,
+      "highlights": -0.15,
+      "tint": -0.1,
+      "vibrance": 0.26,
+      "saturation": 0.12
+    }
+  },
+  {
+    "id": "travel-volcanic-rust",
+    "name": "Volcanic Rust",
+    "category": "Travel & Landscape",
+    "description": "Oxidized iron-rust moss against dark basalt rock.",
+    "grade": {
+      "contrast": 0.26,
+      "blacks": -0.1,
+      "temperature": 0.08,
+      "vibrance": 0.16,
+      "splitTone": {
+        "shadowHue": 215,
+        "shadowAmount": 0.22,
+        "highlightHue": 26,
+        "highlightAmount": 0.26,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "travel-autumn-amber",
+    "name": "Autumn Amber",
+    "category": "Travel & Landscape",
+    "description": "Rich golden-orange foliage with warm golden-hour contrast.",
+    "grade": {
+      "contrast": 0.18,
+      "temperature": 0.22,
+      "vibrance": 0.22,
+      "saturation": 0.1,
+      "splitTone": {
+        "shadowHue": 25,
+        "shadowAmount": 0.14,
+        "highlightHue": 42,
+        "highlightAmount": 0.26,
+        "balance": 0.15
+      }
+    }
+  }
+]

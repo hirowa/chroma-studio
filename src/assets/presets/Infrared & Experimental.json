@@ -1,0 +1,134 @@
+[
+  {
+    "id": "exp-aerochrome",
+    "name": "Aerochrome Crimson",
+    "category": "Infrared & Experimental",
+    "description": "Infrared false-color look shifting foliage toward vivid crimson-magenta.",
+    "grade": {
+      "contrast": 0.22,
+      "vibrance": 0.3,
+      "hueVectors": [
+        { "hueCenter": 0, "saturation": 0.3, "density": 0.2, "hueShift": -10 },
+        { "hueCenter": 60, "saturation": 0.4, "density": 0.1, "hueShift": -30 },
+        { "hueCenter": 120, "saturation": 0.55, "density": 0.25, "hueShift": -30 },
+        { "hueCenter": 180, "saturation": 0.2, "density": 0.15, "hueShift": 15 },
+        { "hueCenter": 240, "saturation": 0.25, "density": 0.3, "hueShift": 0 },
+        { "hueCenter": 300, "saturation": 0.35, "density": 0.1, "hueShift": 10 }
+      ]
+    }
+  },
+  {
+    "id": "exp-bleach-steel",
+    "name": "Bleach Bypass Steel",
+    "category": "Infrared & Experimental",
+    "description": "High-contrast silver retention with desaturated cool metallic midtones.",
+    "grade": {
+      "contrast": 0.46,
+      "highlights": 0.12,
+      "shadows": -0.22,
+      "saturation": -0.58,
+      "temperature": -0.14,
+      "filmFx": {
+        "printStrength": 0.55,
+        "printWarmth": -0.2,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0.28,
+        "grainSize": 1.3,
+        "diffusionAmount": 0,
+        "relightAmount": 0.15,
+        "sharpness": 0.35
+      }
+    }
+  },
+  {
+    "id": "exp-bleach-bronze",
+    "name": "Bleach Bypass Bronze",
+    "category": "Infrared & Experimental",
+    "description": "Gritty silver-retention contrast with warm desaturated bronze tones.",
+    "grade": {
+      "contrast": 0.42,
+      "shadows": -0.18,
+      "saturation": -0.5,
+      "temperature": 0.18,
+      "splitTone": {
+        "shadowHue": 35,
+        "shadowAmount": 0.2,
+        "highlightHue": 45,
+        "highlightAmount": 0.16,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "exp-xpro-lime-cobalt",
+    "name": "X-Pro Lime & Cobalt",
+    "category": "Infrared & Experimental",
+    "description": "Cross-processed E-6 look with acid lime highlights and cobalt shadows.",
+    "grade": {
+      "contrast": 0.3,
+      "tint": -0.24,
+      "vibrance": 0.28,
+      "splitTone": {
+        "shadowHue": 225,
+        "shadowAmount": 0.48,
+        "highlightHue": 78,
+        "highlightAmount": 0.38,
+        "balance": -0.05
+      }
+    }
+  },
+  {
+    "id": "exp-xpro-magenta-teal",
+    "name": "X-Pro Magenta & Teal",
+    "category": "Infrared & Experimental",
+    "description": "Cross-processed slide film with hot magenta shadows and cyan highlights.",
+    "grade": {
+      "contrast": 0.26,
+      "tint": 0.22,
+      "saturation": 0.22,
+      "splitTone": {
+        "shadowHue": 318,
+        "shadowAmount": 0.44,
+        "highlightHue": 182,
+        "highlightAmount": 0.34,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "exp-false-indigo",
+    "name": "False-Color Indigo",
+    "category": "Infrared & Experimental",
+    "description": "Deep indigo shadows paired with warm golden-amber foliage.",
+    "grade": {
+      "contrast": 0.24,
+      "temperature": 0.12,
+      "splitTone": {
+        "shadowHue": 248,
+        "shadowAmount": 0.52,
+        "highlightHue": 42,
+        "highlightAmount": 0.42,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "exp-acid-chartreuse",
+    "name": "Acid Chartreuse",
+    "category": "Infrared & Experimental",
+    "description": "Experimental green-yellow tint with deep plum shadows.",
+    "grade": {
+      "contrast": 0.28,
+      "tint": -0.32,
+      "vibrance": 0.25,
+      "splitTone": {
+        "shadowHue": 285,
+        "shadowAmount": 0.4,
+        "highlightHue": 85,
+        "highlightAmount": 0.36,
+        "balance": 0.1
+      }
+    }
+  }
+]

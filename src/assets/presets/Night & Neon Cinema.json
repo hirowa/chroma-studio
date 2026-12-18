@@ -1,0 +1,169 @@
+[
+  {
+    "id": "night-tokyo-neon",
+    "name": "Tokyo Rain Neon",
+    "category": "Night & Neon Cinema",
+    "description": "Cyan-blue wet shadows with glowing magenta-pink neon halation.",
+    "grade": {
+      "contrast": 0.28,
+      "highlights": 0.08,
+      "shadows": -0.1,
+      "temperature": -0.2,
+      "tint": 0.14,
+      "vibrance": 0.26,
+      "splitTone": {
+        "shadowHue": 205,
+        "shadowAmount": 0.36,
+        "highlightHue": 325,
+        "highlightAmount": 0.28,
+        "balance": 0
+      },
+      "filmFx": {
+        "printStrength": 0.35,
+        "printWarmth": -0.1,
+        "halationAmount": 0.55,
+        "halationThreshold": 0.65,
+        "grainAmount": 0.2,
+        "grainSize": 1.3,
+        "diffusionAmount": 0.28,
+        "relightAmount": 0.12,
+        "sharpness": 0.12
+      }
+    }
+  },
+  {
+    "id": "night-sodium-vapor",
+    "name": "Sodium Vapor Highway",
+    "category": "Night & Neon Cinema",
+    "description": "Warm orange streetlamp glow balanced by cool midnight-blue shadows.",
+    "grade": {
+      "contrast": 0.24,
+      "temperature": 0.16,
+      "splitTone": {
+        "shadowHue": 218,
+        "shadowAmount": 0.42,
+        "highlightHue": 32,
+        "highlightAmount": 0.38,
+        "balance": -0.1
+      },
+      "filmFx": {
+        "printStrength": 0.4,
+        "printWarmth": 0.15,
+        "halationAmount": 0.48,
+        "halationThreshold": 0.68,
+        "grainAmount": 0.24,
+        "grainSize": 1.4,
+        "diffusionAmount": 0.22,
+        "relightAmount": 0.1,
+        "sharpness": 0.08
+      }
+    }
+  },
+  {
+    "id": "night-tungsten-daylight",
+    "name": "Tungsten vs Daylight",
+    "category": "Night & Neon Cinema",
+    "description": "Mixed interior warmth and cool blue-hour exterior separation.",
+    "grade": {
+      "contrast": 0.18,
+      "shadows": 0.12,
+      "temperature": -0.1,
+      "vibrance": 0.18,
+      "splitTone": {
+        "shadowHue": 210,
+        "shadowAmount": 0.3,
+        "highlightHue": 36,
+        "highlightAmount": 0.32,
+        "balance": 0.05
+      }
+    }
+  },
+  {
+    "id": "night-bioluminescent",
+    "name": "Bioluminescent Deep",
+    "category": "Night & Neon Cinema",
+    "description": "Deep charcoal blacks with electric aqua-cyan highlight glow.",
+    "grade": {
+      "exposure": -0.15,
+      "contrast": 0.32,
+      "blacks": -0.18,
+      "temperature": -0.28,
+      "vibrance": 0.3,
+      "splitTone": {
+        "shadowHue": 225,
+        "shadowAmount": 0.28,
+        "highlightHue": 182,
+        "highlightAmount": 0.4,
+        "balance": 0.1
+      }
+    }
+  },
+  {
+    "id": "night-magenta-dusk",
+    "name": "Magenta Dusk Glass",
+    "category": "Night & Neon Cinema",
+    "description": "Cool steel shadows with rose-magenta sunset reflections.",
+    "grade": {
+      "contrast": 0.2,
+      "tint": 0.2,
+      "splitTone": {
+        "shadowHue": 215,
+        "shadowAmount": 0.32,
+        "highlightHue": 335,
+        "highlightAmount": 0.32,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "night-midnight-velvet",
+    "name": "Midnight Velvet",
+    "category": "Night & Neon Cinema",
+    "description": "Rich obsidian shadows with muted champagne speculars.",
+    "grade": {
+      "exposure": -0.1,
+      "contrast": 0.3,
+      "blacks": -0.14,
+      "saturation": -0.18,
+      "splitTone": {
+        "shadowHue": 240,
+        "shadowAmount": 0.18,
+        "highlightHue": 42,
+        "highlightAmount": 0.24,
+        "balance": 0.1
+      },
+      "filmFx": {
+        "printStrength": 0.45,
+        "printWarmth": 0.1,
+        "halationAmount": 0.25,
+        "halationThreshold": 0.72,
+        "grainAmount": 0.18,
+        "grainSize": 1.2,
+        "diffusionAmount": 0.18,
+        "relightAmount": 0.25,
+        "sharpness": 0.1
+      }
+    }
+  },
+  {
+    "id": "night-after-hours",
+    "name": "Halation After Hours",
+    "category": "Night & Neon Cinema",
+    "description": "Heavy red-orange film halation and soft optical bloom for night scenes.",
+    "grade": {
+      "contrast": 0.22,
+      "blacks": 0.08,
+      "filmFx": {
+        "printStrength": 0.45,
+        "printWarmth": 0.15,
+        "halationAmount": 0.72,
+        "halationThreshold": 0.58,
+        "grainAmount": 0.28,
+        "grainSize": 1.4,
+        "diffusionAmount": 0.38,
+        "relightAmount": 0.15,
+        "sharpness": 0.05
+      }
+    }
+  }
+]

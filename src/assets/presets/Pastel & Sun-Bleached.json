@@ -1,0 +1,135 @@
+[
+  {
+    "id": "pastel-polaroid-70s",
+    "name": "70s Polaroid Fade",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Lifted milky-blue shadows and faded warm yellow highlights.",
+    "grade": {
+      "contrast": -0.14,
+      "blacks": 0.24,
+      "highlights": -0.16,
+      "saturation": -0.22,
+      "splitTone": {
+        "shadowHue": 200,
+        "shadowAmount": 0.26,
+        "highlightHue": 48,
+        "highlightAmount": 0.24,
+        "balance": 0
+      },
+      "filmFx": {
+        "printStrength": 0.4,
+        "printWarmth": 0.2,
+        "halationAmount": 0.12,
+        "halationThreshold": 0.78,
+        "grainAmount": 0.2,
+        "grainSize": 1.4,
+        "diffusionAmount": 0.2,
+        "relightAmount": 0,
+        "sharpness": 0
+      }
+    }
+  },
+  {
+    "id": "pastel-peach-sorbet",
+    "name": "Peach Sorbet",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Warm apricot-peach midtones with airy ivory highlights.",
+    "grade": {
+      "exposure": 0.25,
+      "contrast": -0.12,
+      "blacks": 0.14,
+      "temperature": 0.22,
+      "tint": 0.08,
+      "saturation": -0.12
+    }
+  },
+  {
+    "id": "pastel-lavender-fog",
+    "name": "Lavender Morning Fog",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Dreamy high-key lilac tint with soft pearly highlights.",
+    "grade": {
+      "exposure": 0.22,
+      "contrast": -0.15,
+      "blacks": 0.18,
+      "temperature": -0.12,
+      "tint": 0.18,
+      "saturation": -0.16
+    }
+  },
+  {
+    "id": "pastel-salt-coast",
+    "name": "Salt-Bleached Coast",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Overexposed sun-washed coastal palette with pale cyan skies.",
+    "grade": {
+      "exposure": 0.35,
+      "contrast": -0.18,
+      "blacks": 0.2,
+      "temperature": -0.1,
+      "saturation": -0.3
+    }
+  },
+  {
+    "id": "pastel-seafoam-chalk",
+    "name": "Seafoam & Chalk",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Soft translucent mint-seafoam midtones with matte chalk whites.",
+    "grade": {
+      "exposure": 0.2,
+      "contrast": -0.1,
+      "blacks": 0.14,
+      "tint": -0.14,
+      "temperature": -0.08,
+      "saturation": -0.15
+    }
+  },
+  {
+    "id": "pastel-expired-rose",
+    "name": "Expired Agfa Rose",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Dusty rose-magenta shadow cast with faded straw-gold highlights.",
+    "grade": {
+      "contrast": -0.08,
+      "blacks": 0.16,
+      "tint": 0.16,
+      "saturation": -0.18,
+      "splitTone": {
+        "shadowHue": 330,
+        "shadowAmount": 0.28,
+        "highlightHue": 46,
+        "highlightAmount": 0.22,
+        "balance": 0
+      }
+    }
+  },
+  {
+    "id": "pastel-vhs-nostalgia",
+    "name": "Soft VHS Nostalgia",
+    "category": "Pastel & Sun-Bleached",
+    "description": "Muted cyan-green shadow fade with soft halation and bloom.",
+    "grade": {
+      "contrast": -0.12,
+      "blacks": 0.22,
+      "saturation": -0.2,
+      "splitTone": {
+        "shadowHue": 175,
+        "shadowAmount": 0.24,
+        "highlightHue": 45,
+        "highlightAmount": 0.14,
+        "balance": -0.1
+      },
+      "filmFx": {
+        "printStrength": 0.25,
+        "printWarmth": 0,
+        "halationAmount": 0.22,
+        "halationThreshold": 0.7,
+        "grainAmount": 0.26,
+        "grainSize": 1.8,
+        "diffusionAmount": 0.3,
+        "relightAmount": 0,
+        "sharpness": 0
+      }
+    }
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "mono-silver-gelatin",
+    "name": "Silver Gelatin",
+    "category": "Monochrome Darkroom",
+    "description": "Classic darkroom silver gelatin contrast with fine organic grain.",
+    "grade": {
+      "contrast": 0.34,
+      "highlights": -0.08,
+      "blacks": -0.14,
+      "saturation": -1,
+      "filmFx": {
+        "printStrength": 0.5,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0.32,
+        "grainSize": 1.4,
+        "diffusionAmount": 0.06,
+        "relightAmount": 0.15,
+        "sharpness": 0.24
+      }
+    }
+  },
+  {
+    "id": "mono-platinum-sepia",
+    "name": "Platinum Sepia",
+    "category": "Monochrome Darkroom",
+    "description": "Warm espresso-sepia midtones with creamy ivory highlights.",
+    "grade": {
+      "contrast": 0.18,
+      "blacks": 0.06,
+      "saturation": -1,
+      "splitTone": {
+        "shadowHue": 28,
+        "shadowAmount": 0.38,
+        "highlightHue": 42,
+        "highlightAmount": 0.32,
+        "balance": 0.1
+      },
+      "filmFx": {
+        "printStrength": 0.45,
+        "printWarmth": 0.25,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0.24,
+        "grainSize": 1.3,
+        "diffusionAmount": 0.1,
+        "relightAmount": 0,
+        "sharpness": 0.12
+      }
+    }
+  },
+  {
+    "id": "mono-prussian-cyanotype",
+    "name": "Prussian Cyanotype",
+    "category": "Monochrome Darkroom",
+    "description": "19th-century Prussian blue iron-salt print with crisp whites.",
+    "grade": {
+      "contrast": 0.28,
+      "whites": 0.12,
+      "saturation": -1,
+      "splitTone": {
+        "shadowHue": 215,
+        "shadowAmount": 0.62,
+        "highlightHue": 200,
+        "highlightAmount": 0.18,
+        "balance": -0.2
+      }
+    }
+  },
+  {
+    "id": "mono-selenium-plum",
+    "name": "Selenium Plum",
+    "category": "Monochrome Darkroom",
+    "description": "Cool plum-selenium deep blacks paired with neutral paper highlights.",
+    "grade": {
+      "contrast": 0.3,
+      "blacks": -0.1,
+      "saturation": -1,
+      "splitTone": {
+        "shadowHue": 285,
+        "shadowAmount": 0.24,
+        "highlightHue": 44,
+        "highlightAmount": 0.1,
+        "balance": -0.1
+      },
+      "filmFx": {
+        "printStrength": 0.35,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.85,
+        "grainAmount": 0.2,
+        "grainSize": 1.2,
+        "diffusionAmount": 0,
+        "relightAmount": 0.1,
+        "sharpness": 0.2
+      }
+    }
+  },
+  {
+    "id": "mono-highkey-ivory",
+    "name": "High-Key Ivory",
+    "category": "Monochrome Darkroom",
+    "description": "Airy bright monochrome with lifted shadows and soft tonal roll-off.",
+    "grade": {
+      "exposure": 0.45,
+      "contrast": -0.06,
+      "shadows": 0.24,
+      "blacks": 0.12,
+      "saturation": -1,
+      "splitTone": {
+        "shadowHue": 35,
+        "shadowAmount": 0.12,
+        "highlightHue": 48,
+        "highlightAmount": 0.18,
+        "balance": 0.2
+      }
+    }
+  },
+  {
+    "id": "mono-noir-charcoal",
+    "name": "Noir Charcoal",
+    "category": "Monochrome Darkroom",
+    "description": "Punchy detective-noir contrast with crushed blacks and spotlight pop.",
+    "grade": {
+      "exposure": -0.15,
+      "contrast": 0.52,
+      "shadows": -0.22,
+      "blacks": -0.24,
+      "saturation": -1,
+      "filmFx": {
+        "printStrength": 0.4,
+        "printWarmth": 0,
+        "halationAmount": 0,
+        "halationThreshold": 0.8,
+        "grainAmount": 0.42,
+        "grainSize": 1.6,
+        "diffusionAmount": 0.14,
+        "relightAmount": 0.45,
+        "sharpness": 0.28
+      }
+    }
+  },
+  {
+    "id": "mono-copper-tint",
+    "name": "Copper Sulfide",
+    "category": "Monochrome Darkroom",
+    "description": "Charcoal shadows with subtle metallic rose-copper highlights.",
+    "grade": {
+      "contrast": 0.26,
+      "saturation": -1,
+      "splitTone": {
+        "shadowHue": 220,
+        "shadowAmount": 0.14,
+        "highlightHue": 18,
+        "highlightAmount": 0.36,
+        "balance": 0.15
+      }
+    }
+  }
+]
